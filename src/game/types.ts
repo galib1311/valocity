@@ -23,3 +23,13 @@ export type InputState = {
   right: boolean;
   jump: boolean;
 };
+
+export interface Particle {
+  x: number;
+  y: number;
+  vx: number;
+  vy: number;
+  life: number;
+  color: string;
+  size: number;
+}
